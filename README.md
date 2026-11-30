@@ -153,15 +153,6 @@ usa directamente como origen de datos en los TableAdapters.
 
 ---
 
-## 📸 Capturas (opcional)
-
-No hay capturas de pantalla incluidas en este repositorio, pero la interfaz
-consiste en un menú principal con íconos que abren los forms de:
-Productos, Ventas, Compras y Contacto, cada uno con grids, textboxes,
-dateTimePickers y comboboxes para la navegación y filtrado de datos.
-
----
-
 ## 🗺️ Roadmap / ideas futuras
 
 - [ ] Implementar el código "standby" para búsqueda de clientes/proveedores
